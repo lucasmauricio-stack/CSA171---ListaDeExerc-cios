@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\bin\Debug\ProjetoExemplo.exe.config
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\bin\Debug\ProjetoExemplo.exe
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\bin\Debug\ProjetoExemplo.pdb
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\obj\Debug\ProjetoExemplo.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\obj\Debug\ProjetoExemplo.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\obj\Debug\ProjetoExemplo.exe
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\obj\Debug\ProjetoExemplo.pdb
+C:\Users\aluno\source\repos\ProjetoExemplo\ProjetoExemplo\obj\Debug\ProjetoExemplo.exe.config
